@@ -15,14 +15,6 @@ export const router = createBrowserRouter([
         path: 'campaigns',
         element: <GamificationPage />,
       },
-      {
-        path: '*',
-        element: (
-          <div className="flex-1 flex items-center justify-center text-[#616161] font-['Inter',sans-serif] text-[16px]">
-            Page Not Found
-          </div>
-        ),
-      },
     ],
   },
 ]);
