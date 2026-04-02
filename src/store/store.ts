@@ -1,9 +1,11 @@
 import { configureStore } from "@reduxjs/toolkit";
-import counterReducer from "../features/counter/counterSlice";
+import gamificationReducer from "../features/gamification/gamificationSlice";
+import uiReducer from "../features/ui/uiSlice";
 
 export const store = configureStore({
   reducer: {
-    counter: counterReducer,
+    gamification: gamificationReducer,
+    ui: uiReducer,
   },
 });
 
