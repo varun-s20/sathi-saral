@@ -3,7 +3,7 @@
 A high-fidelity, pixel-perfect React implementation of a Reward Management Dashboard. This project focuses on visual excellence, state management consistency, and production-level code standards.
 
 ## 🚀 Live Demo
-_Placeholder: [saral-gamification-dashboard.vercel.app](https://saral-gamification-dashboard.vercel.app)_
+_Placeholder: [sathi-saral.netlify.app](https://sathi-saral.netlify.app)_
 
 ---
 
@@ -65,7 +65,7 @@ src/
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/varun-s20/sathi-saral.git
    ```
 2. Install dependencies:
    ```bash
